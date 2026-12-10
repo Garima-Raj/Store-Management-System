@@ -1,7 +1,6 @@
 # TrendyMart – Full-Stack Store Management System
 
 A modern, full-featured **e-commerce store management web application** built with **Python**, **Django**, **SQLite**, **Bootstrap 5**, and responsive design.  
-Perfect for learning full-stack development, project submission, or portfolio showcase.  
 
 ## ✨ Features
 
